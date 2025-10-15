@@ -1,0 +1,8 @@
+C:\Users\noahc\source\repos\Backend102\Backend102\bin\Debug\Backend102.exe.config
+C:\Users\noahc\source\repos\Backend102\Backend102\bin\Debug\Backend102.exe
+C:\Users\noahc\source\repos\Backend102\Backend102\bin\Debug\Backend102.pdb
+C:\Users\noahc\source\repos\Backend102\Backend102\obj\Debug\Backend102.csproj.AssemblyReference.cache
+C:\Users\noahc\source\repos\Backend102\Backend102\obj\Debug\Backend102.csproj.CoreCompileInputs.cache
+C:\Users\noahc\source\repos\Backend102\Backend102\obj\Debug\Backend102.exe
+C:\Users\noahc\source\repos\Backend102\Backend102\obj\Debug\Backend102.pdb
+C:\Users\noahc\source\repos\Backend102\Backend102\obj\Debug\Backend102.exe.config
